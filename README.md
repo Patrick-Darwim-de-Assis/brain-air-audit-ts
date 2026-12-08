@@ -18,6 +18,7 @@ Protótipo full-stack desenvolvido em **TypeScript** para demonstrar o fluxo de 
     cd backend
     npm install
     npm run start:dev
+```
 
 ### 2. Iniciar o Front-end (Next.js — porta 3000)
 Em outro terminal:
@@ -25,5 +26,6 @@ Em outro terminal:
     cd frontend
     npm install
     npm run dev
+```
 
 Acesse http://localhost:3000 no navegador.
